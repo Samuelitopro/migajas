@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Definición de Migajero</title>
+  <style>
+    /* ===== ESTILOS GENERALES ===== */
+    :root {
+      --color-principal: #6c63ff;
+      --color-fondo: #f9f9ff;
+      --color-texto: #333;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #e8ecff, #f9f9ff);
+      color: var(--color-texto);
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: var(--color-principal);
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 2em;
+      font-weight: 700;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .contenedor {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      line-height: 1.7;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .contenedor.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    img {
+      display: block;
+      margin: 0 auto 25px auto;
+      width: 80%;
+      max-width: 350px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      color: var(--color-principal);
+      border-left: 6px solid var(--color-principal);
+      padding-left: 10px;
+      margin-top: 30px;
+    }
+
+    ul {
+      text-align: left;
+      margin-left: 25px;
+      padding-left: 10px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      text-align: justify;
+    }
+
+    footer {
+      text-align: center;
+      color: #555;
+      font-size: 0.9em;
+      margin-top: 40px;
+      padding: 20px 0;
+      background-color: #f1f1f1;
+      border-top: 2px solid #ddd;
+    }
+
+    /* ===== BOTÓN VOLVER ARRIBA ===== */
+    #btnArriba {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: var(--color-principal);
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 50%;
+      font-size: 22px;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+    }
+
+    #btnArriba:hover {
+      background-color: #5548ff;
+      transform: scale(1.1);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 600px) {
+      header {
+        font-size: 1.6em;
+        padding: 20px 10px;
+      }
+
+      .contenedor {
+        margin: 15px;
+        padding: 20px;
+      }
+
+      img {
+        width: 100%;
+        max-width: 280px;
+      }
+
+      p, li {
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 1.2em;
+      }
+
+      #btnArriba {
+        bottom: 20px;
+        right: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>Definición de "Migajero"</header>
+
+  <div class="contenedor">
+    <img src="migajero.jpg" alt="Imagen de un migajero">
+
+    <p>
+      En el contexto de relaciones y exparejas, <strong>"migajero"</strong> es un término coloquial que se usa para describir a una persona que, tras una ruptura amorosa,
+      <strong>no quiere una relación formal pero tampoco suelta del todo a su ex pareja</strong>. En lugar de cortar el contacto por completo, esta persona ofrece 
+      “migajas” emocionales o afectivas —pequeños gestos de atención, mensajes esporádicos, coqueteos ambiguos— que mantienen a la otra persona enganchada o con la esperanza de una posible reconciliación.
+    </p>
+
+    <h2>🥖 Características de un "migajero":</h2>
+    <ul>
+      <li><strong>Contacto intermitente:</strong> Aparece y desaparece sin compromiso, a menudo cuando necesita atención o validación.</li>
+      <li><strong>Mensajes ambiguos:</strong> Dice cosas como “te extraño” o “nadie me entiende como tú”, pero sin intención de retomar la relación.</li>
+      <li><strong>Evita compromisos:</strong> No quiere volver formalmente, pero tampoco permite que la otra persona siga adelante.</li>
+      <li><strong>Genera confusión emocional:</strong> La persona que recibe las “migajas” puede sentirse confundida, esperanzada o atrapada.</li>
+    </ul>
+
+    <h2>🎭 ¿Por qué alguien actúa como migajero?</h2>
+    <ul>
+      <li><strong>Necesidad de validación:</strong> Busca sentirse deseado o importante.</li>
+      <li><strong>Miedo a la soledad:</strong> No quiere estar solo, pero tampoco quiere comprometerse.</li>
+      <li><strong>Control emocional:</strong> Mantiene el poder sobre la otra persona al no cerrar del todo el vínculo.</li>
+    </ul>
+
+    <h2>💡 ¿Qué hacer si estás lidiando con un migajero?</h2>
+    <ul>
+      <li>Reconocer el patrón.</li>
+      <li>Establecer límites claros.</li>
+      <li>Priorizar tu bienestar emocional.</li>
+      <li>Considerar el contacto cero si es necesario para sanar.</li>
+    </ul>
+  </div>
+
+  <footer>© 2025 - Página informativa creada por samuelito</footer>
+
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <button id="btnArriba" title="Volver arriba">↑</button>
+
+  <script>
+    // Mostrar animación al hacer scroll
+    const contenedor = document.querySelector('.contenedor');
+    const mostrarAnimacion = () => {
+      const posicion = contenedor.getBoundingClientRect().top;
+      const alturaPantalla = window.innerHeight / 1.2;
+      if (posicion < alturaPantalla) {
+        contenedor.classList.add('visible');
+      }
+    };
+    window.addEventListener('scroll', mostrarAnimacion);
+    mostrarAnimacion();
+
+    // Botón volver arriba
+    const btnArriba = document.getElementById('btnArriba');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 200) {
+        btnArriba.style.display = 'block';
+      } else {
+        btnArriba.style.display = 'none';
+      }
+    });
+    btnArriba.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+</body>
+</html>
